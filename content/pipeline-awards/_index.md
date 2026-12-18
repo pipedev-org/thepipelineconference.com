@@ -8,17 +8,19 @@ author: "Iris Hwang"
 
 **The Pipeline Awards recognizes and honors the outstanding tools used in production and the individuals that further CG pipeline technologies.**
 
-Thank you to everyone who put a project or a person forward. Submissions have closed and our independent panel of judges has made its decisions. Awardees are being contacted directly.
+Thank you to everyone who put a project or a person forward, voted, and joined us for the show.
 
 > ### The Pipeline Awards Show — Tuesday 15 December 2026
 >
-> The 10th Pipeline Awards will be presented as a featured show, streamed on [The Pipeline Conference YouTube channel](https://www.youtube.com/@ThePipelineConference), closing out our 2026 programme. Our awardees' work will be on screen, each of them speaking to you directly from wherever they are, alongside messages from the judges. Afterwards we will open rooms on [Discord](https://discord.gg/PU8hygUfbf) so you can talk to the people whose tools you depend on.
+> The 10th Pipeline Awards were presented live online on Tuesday 15 December 2026, closing out our 2026 programme.
 >
-> **Streamed free on Tuesday 15 December 2026, starting at 9:00am Pacific Time.** <a href="https://luma.com/hvrcu94q" target="_blank" rel="noopener noreferrer">Register free on Luma</a>, or [subscribe to our newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) for news from TPC.
+> Congratulations to our 2026 winners: **Jean-Francois Panisset**, Pipeline Hero of the Year, and **Realtime Pipeline on Twisted**, from the team at Dwarf Animation Studio, Pipeline Project of the Year.
+>
+> **The recording is coming soon to [The Pipeline Conference YouTube channel](https://www.youtube.com/@ThePipelineConference).** [Subscribe to our newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) and we will let you know when it is up.
 
 The Pipeline Awards recognizes excellence in the development and integration of CG pipelines. The tools and people that save loads of time and mix creative genius with a clear grasp of how to make a laborious process easier and faster. This is why we have created the Awards. In this story, they are the hero! And we want to celebrate them and their work!
 
-This year's public vote is for **Pipeline Project of the Year**, honoring tools worthy of industry recognition for the benefits they have brought to one or more studios.
+This year's public vote was for **Pipeline Project of the Year**, honoring tools worthy of industry recognition for the benefits they have brought to one or more studios.
 
 ## Awards Categories
 

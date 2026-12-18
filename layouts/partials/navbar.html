@@ -1,6 +1,8 @@
 {{ $p := .RelPermalink }}
 <nav class="navbar" aria-label="Primary">
     <a href="/" {{ if eq $p "/" }}class="current" {{ end }}>Home</a>
+    {{/* Shown while the home page's GDC section is up (gdc_feature.end_date). */}}
+    {{ with site.Home.Params.gdc_feature }}{{ if gt (time.AsTime .end_date) now }}<a href="/#gdc">GDC 2027</a>{{ end }}{{ end }}
     <a href="/2026-event-schedule/">Schedule</a>
     <a href="/2026-speakers/">Speakers</a>
     <div class="navbar-dropdown">

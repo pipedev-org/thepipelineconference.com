@@ -936,3 +936,54 @@ code { font-family: var(--font-mono); }
     .spotlights-title { font-size: 1.8em; }
     .spotlights .keynote-inner + .keynote-inner { margin-top: 40px; padding-top: 40px; }
 }
+
+/* ---- GDC Festival of Gaming 2027: Community Partner section (home, under the hero) ----
+   Inside the panel we follow the GDC Community Partner guidelines (Jul 2026): the official
+   white logo on a solid GDC Midnight ground, never under 50px tall, with clearspace around it;
+   the official logo | hairline | date lockup (date in Figtree Medium caps); only the approved
+   pairings (white and Skyline on Midnight, Midnight text on white or Skyline buttons); no
+   gradients, tints or off-brand colours; the official web ads shown as supplied. */
+@font-face{font-family:'Figtree';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/figtree-500.woff2') format('woff2')}
+.gdc-feature { --gdc-midnight: #000041; --gdc-skyline: #7c9ffe; padding: 64px 0 8px; background: var(--color-bg); scroll-margin-top: 80px; }
+.gdc-panel { background: var(--gdc-midnight); color: #fff; border-radius: var(--radius-lg); padding: 30px 44px 40px; }
+/* Clearspace: 0.28 x the logo's height on every side (18px at 64px). */
+.gdc-lockup { padding: 18px 18px 18px 0; display: inline-block; }
+.gdc-lockup img { display: block; width: auto; }
+.gdc-lockup-full { height: 64px; }
+.gdc-lockup-compact { display: none; }
+.gdc-eyebrow { font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gdc-skyline); margin: 8px 0 10px; }
+.gdc-title { color: #fff; font-size: 2.3em; font-weight: 800; line-height: 1.12; letter-spacing: -.01em; margin: 0 0 14px; }
+.gdc-intro { color: #fff; font-size: 1.05em; line-height: 1.7; max-width: 780px; margin: 0; }
+.gdc-intro a, .gdc-updates a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.gdc-intro a:hover, .gdc-updates a:hover { color: var(--gdc-skyline); }
+.gdc-items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 30px 0 0; }
+.gdc-item { border: 1px solid var(--gdc-skyline); border-radius: var(--radius-md); padding: 20px 20px 22px; }
+.gdc-item-kicker { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gdc-skyline); margin: 0 0 8px; }
+.gdc-item-title { color: #fff; font-size: 1.3rem; font-weight: 800; line-height: 1.2; margin: 0 0 6px; }
+.gdc-item-meta { font-family: var(--font-mono); font-size: 12px; letter-spacing: .04em; color: var(--gdc-skyline); margin: 0 0 12px; }
+.gdc-item-body { color: #fff; font-size: .97rem; line-height: 1.6; margin: 0; }
+.gdc-pass { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin: 26px 0 0; padding: 18px 20px; border: 1px solid #fff; border-radius: var(--radius-md); }
+.gdc-pass-text { color: #fff; font-size: 1.02rem; font-weight: 600; line-height: 1.45; margin: 0; flex: 1 1 300px; }
+.gdc-code { font-family: var(--font-mono); font-size: 1.05rem; font-weight: 600; letter-spacing: .06em; color: #fff; background: transparent; border: 2px dashed #fff; border-radius: var(--radius-sm); padding: 7px 14px; user-select: all; }
+.btn-gdc { background-color: #fff; border-color: #fff; color: var(--gdc-midnight); }
+.btn-gdc:hover { background-color: var(--gdc-skyline); border-color: var(--gdc-skyline); color: var(--gdc-midnight); }
+.gdc-updates { color: #fff; font-size: .95rem; line-height: 1.6; margin: 18px 0 0; }
+.gdc-banner { display: block; width: fit-content; max-width: 100%; margin: 30px auto 0; }
+.gdc-banner img { display: block; max-width: 100%; height: auto; }
+@media (max-width: 900px) {
+    .gdc-items { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+    .gdc-feature { padding-top: 44px; }
+    .gdc-panel { padding: 18px 20px 26px; }
+    /* The full lockup would drop the logo under 50px here, so show the logo alone (52px,
+       with its clearspace) and set the dates beneath it in the lockup's typeface. */
+    .gdc-feature { scroll-margin-top: 110px; }
+    .gdc-lockup { padding: 15px 15px 15px 0; }
+    .gdc-lockup .gdc-lockup-full { display: none; }
+    .gdc-lockup-compact { display: flex; flex-direction: column; align-items: flex-start; gap: 15px; }
+    .gdc-lockup-compact img { height: 52px; }
+    .gdc-lockup-date { font-family: 'Figtree', var(--font-body); font-weight: 500; font-size: 15px; line-height: 1.35; letter-spacing: .02em; text-transform: uppercase; color: #fff; }
+    .gdc-title { font-size: 1.75em; }
+    .gdc-pass .btn { width: 100%; text-align: center; }
+}

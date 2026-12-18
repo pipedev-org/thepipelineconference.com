@@ -7,13 +7,20 @@
 {{ if not $past }}
 {{ $date := "" }}{{ with .date }}{{ $date = time.AsTime . }}{{ end }}
 <section class="hero-feature hero-feature--{{ default "cyan" .accent }}" aria-labelledby="hero-feature-title">
-    {{ with $date }}
+    {{/* tile: {top, main, bottom} overrides the date tile, e.g. a multi-day event: Mar / 1–4 / 2027 */}}
+    {{ with .tile }}
+    <div class="hero-feature-tile" aria-hidden="true">
+        <span class="hero-feature-tile-month">{{ .top }}</span>
+        <span class="hero-feature-tile-day">{{ .main }}</span>
+        <span class="hero-feature-tile-weekday">{{ .bottom }}</span>
+    </div>
+    {{ else }}{{ with $date }}
     <div class="hero-feature-tile" aria-hidden="true">
         <span class="hero-feature-tile-month">{{ .Format "Jan" }}</span>
         <span class="hero-feature-tile-day">{{ .Format "2" }}</span>
         <span class="hero-feature-tile-weekday">{{ .Format "Mon" }}</span>
     </div>
-    {{ end }}
+    {{ end }}{{ end }}
     <div class="hero-feature-body">
         {{ with .eyebrow }}<p class="hero-feature-eyebrow">{{ . }}</p>{{ end }}
         <h2 class="hero-feature-title" id="hero-feature-title">{{ .title }}</h2>

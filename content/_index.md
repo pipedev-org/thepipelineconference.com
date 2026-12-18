@@ -15,35 +15,69 @@ event_location: "TPC 2026"
 event_badges: ["Online", "Free"]
 event_address: "Watch the recordings from anywhere"
 event_date: "Tuesday 20 & Tuesday 27 October 2026"
-event_time: "Mornings 09:00 – 12:00 Pacific · Speaker Series kickoff 14:00 Pacific on the 20th"
+event_time: "The Pipeline Awards · Tuesday 15 December 2026"
 
-banner_blurb: "Two days of talks from people who have built production pipelines at Digital Domain, Stability AI, Pixar, Ubisoft, Sony Pictures Imageworks and The Mill, plus the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. All three sessions are now free to watch on YouTube, and the tenth Pipeline Awards close out the year on Tuesday 15 December."
+banner_blurb: "Two days of talks from people who have built production pipelines at Digital Domain, Stability AI, Pixar, Ubisoft, Sony Pictures Imageworks and The Mill, plus the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. All three sessions are free to watch on YouTube, and the tenth Pipeline Awards closed out the year on 15 December. Next, the DPPA is a GDC Festival of Gaming Community Partner, in San Francisco from 1 to 4 March 2027."
 
 # The hero shows these bullets in place of the blurb (the blurb stays as the meta description).
 # Markdown is allowed: lead with a bold phrase so the list scans.
 banner_points:
   - "**Two days of talks, free to watch** from people who have built production pipelines at Digital Domain, Stability AI, Pixar, Ubisoft, Sony Pictures Imageworks and The Mill"
   - "**DPPA Online Speaker Series kickoff** with Alex Hughes of Miris, recorded on the afternoon of the 20th"
-  - "**Every talk ended in live Q&A** with the speakers"
+  - "**The tenth Pipeline Awards** closed out the year on 15 December: congratulations to Jean-Francois Panisset and the Realtime Pipeline on Twisted team at Dwarf Animation Studio. The recording is coming soon to our [YouTube channel](https://www.youtube.com/@ThePipelineConference)"
 
 # The next big event, as a callout card in the hero just under the TPC 2026 block.
 # It removes itself once end_date has passed. Delete or comment out to hide it sooner.
 hero_feature:
-  eyebrow: "Next up · The tenth Pipeline Awards"
-  title: "The Pipeline Awards Show"
-  date: 2026-12-15
-  time: "9:00am Pacific Time"
-  format: "Streamed free online"
-  description: "Our awardees' work on screen, messages from the judges, then open rooms on Discord."
-  accent: "purple"
-  end_date: 2026-12-16
+  eyebrow: "Next up · GDC Festival of Gaming 2027"
+  title: "We're bringing the pipeline community to GDC"
+  tile: { top: "Mar", main: "1–4", bottom: "2027" }
+  time: "1 – 4 March 2027"
+  format: "San Francisco"
+  description: "The DPPA is a GDC Community Partner: our Global Pipelines Forum and a community meetup at the Moscone Center, with Beers of a Feather in the works."
+  end_date: 2027-03-05
   buttons:
-    - text: "Register free on Luma"
-      url: "https://luma.com/hvrcu94q"
+    - text: "What we're planning"
+      url: "/#gdc"
       style: "btn-feature"
-    - text: "Meet the nominees"
-      url: "/pipeline-awards/"
-      style: "btn-ghost"
+
+# GDC Festival of Gaming 2027, as a featured section under the hero (layouts/partials/gdc-feature.html).
+# The partnership needs the GDC logo and dates on the site until 4 March 2027 and a month of the
+# official banner ad; the section, the hero card above and the navbar link go away after end_date.
+gdc_feature:
+  end_date: 2027-03-05
+  eyebrow: "Next up · GDC Community Partner"
+  heading: "We're bringing the pipeline community to GDC"
+  intro: "TPC 2026 is a wrap. Next, the DPPA heads to GDC Festival of Gaming in San Francisco as a Community Partner, bringing pipeline developers, technical artists and TDs from games, film and beyond together in person."
+  lockup: "/img/gdc/gdc-festival-of-gaming-lockup-white.svg"
+  logo: "/img/gdc/gdc-festival-of-gaming-white.svg"
+  dates: "1 - 4 March 2027"
+  location: "San Francisco"
+  items:
+    - kicker: "GDC session"
+      title: "Global Pipelines Forum"
+      meta: "90 minutes · Roundtable · Time to be announced"
+      body: "Our signature Global CG Pipelines Birds of a Feather, straight from SIGGRAPH to GDC: pipeline developers, technical artists and technical leads comparing what is working across studios."
+    - kicker: "At the Moscone Center"
+      title: "Community meetup"
+      meta: "Time to be announced"
+      body: "Come and learn about the DPPA and our partners, what we do all year round, and how to get involved."
+    - kicker: "After hours"
+      title: "Beers of a Feather: GDC Edition"
+      meta: "Date and venue to be announced"
+      body: "Relax, talk shop and network with fellow pipeline TDs, technical artists and tools developers. We're planning it with Turtle Tech Art, and the RSVP will go up on Luma."
+  pass:
+    text: "Save 10% on a GDC Festival of Gaming pass with our Community Partner code"
+    code: "CP-3OeIl"
+    button: "Get your pass"
+    url: "https://gdconf.com/"
+  updates: 'We will post times and RSVP links here, in our <a href="https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv">newsletter</a> and on <a href="https://discord.gg/PU8hygUfbf">Discord</a>.'
+  # Official GDC Community Partner web ads, unaltered (728x90, and 300x50 on phones).
+  banner:
+    url: "https://gdconf.com/"
+    desktop: "/img/gdc/gdc27-community-web-ad-728x90.gif"
+    mobile: "/img/gdc/gdc27-community-web-ad-300x50.gif"
+    alt: "We're bringing our community to GDC. GDC Festival of Gaming, March 1 to 4, 2027, San Francisco."
 
 # The October sessions are over, so the hero buttons link to their YouTube recordings.
 banner_buttons:
@@ -114,7 +148,7 @@ spotlights:
 online_events:
   eyebrow: "TPC 2026 · Online · Free"
   heading: "Two days of talks and an awards show"
-  intro: "We moved TPC 2026 online from Vancouver, and the room got a whole lot bigger. Tuesday 20 October ran morning and afternoon: The Agentic Pipeline, then the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. Core Pipeline Services followed on the 27th. All three sessions are now free to watch on YouTube, and the tenth Pipeline Awards close out the year on Tuesday 15 December, streamed free from 9:00am Pacific Time: <a href=\"https://luma.com/hvrcu94q\" target=\"_blank\" rel=\"noopener noreferrer\">register free on Luma</a>, <a href=\"/2026-event-schedule/\">see the full run of show</a>, or <a href=\"https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv\">subscribe to our newsletter</a> for news from TPC."
+  intro: "We moved TPC 2026 online from Vancouver, and the room got a whole lot bigger. Tuesday 20 October ran morning and afternoon: The Agentic Pipeline, then the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. Core Pipeline Services followed on the 27th, and the tenth Pipeline Awards closed out the year on Tuesday 15 December. All three October sessions are free to watch on YouTube, and the Awards recording is on its way: <a href=\"https://www.youtube.com/@ThePipelineConference\" target=\"_blank\" rel=\"noopener noreferrer\">follow the channel</a>, <a href=\"/2026-event-schedule/\">see the full run of show</a>, or <a href=\"https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv\">subscribe to our newsletter</a> for news from TPC."
   items:
     - eyebrow: "Tuesday 20 October · Morning"
       title: "The Agentic Pipeline"
@@ -166,14 +200,15 @@ online_events:
       video_url: "https://youtu.be/u6NRNxPXdTo"
     - eyebrow: "Tuesday 15 December"
       title: "The Pipeline Awards Show"
-      subtitle: "Closing out the year on the TPC YouTube channel"
+      subtitle: "Closing out the year, live online"
       date: "Tuesday 15 December 2026"
       end_date: 2026-12-16
-      format: "09:00 Pacific · Streamed show · Free"
-      speakers: "Announced on the night"
+      format: "09:00 Pacific · Presented live online · Free"
+      speakers: "Our 2026 awardees"
       cost: "Free"
       accent: "purple"
-      body: "The tenth Pipeline Awards, now its own produced show. We present our awardees' work on screen, with each of them speaking to you directly, messages from the judges, and open rooms on Discord afterwards so you can talk to the people whose tools you depend on. Read more <a href=\"/pipeline-awards/\">about the awards</a>."
+      body: "The tenth Pipeline Awards, presented as its own show. Congratulations to Jean-Francois Panisset, Pipeline Hero of the Year, and to the team at Dwarf Animation Studio, whose Realtime Pipeline on Twisted won Pipeline Project of the Year. Thank you to everyone who voted and tuned in: the recording is coming soon to our YouTube channel. Read more <a href=\"/pipeline-awards/\">about the awards</a>."
+      cta_past: "Recording coming soon"
       cta_text: "Register free on Luma"
       cta_url: "https://luma.com/hvrcu94q"
       cta_style: "btn-accent"
@@ -225,7 +260,7 @@ why_attend:
       link_text: "See the schedule"
       link_url: "/2026-event-schedule/"
     - title: "Celebrate the latest advances with the Pipeline Awards"
-      body: "The tenth Pipeline Awards close out the year on Tuesday 15 December, streamed free at 9:00am Pacific Time. Nominations are closed and our independent panel has made its decisions, across two categories: Pipeline Project of the Year, for the tools that save studios months of work, and Pipeline Hero of the Year, for the people who build them."
+      body: "The tenth Pipeline Awards closed out the year on Tuesday 15 December, with the recording coming soon to our YouTube channel. Our independent panel chose this year's awardees across two categories: Pipeline Project of the Year, for the tools that save studios months of work, and Pipeline Hero of the Year, for the people who build them."
       image: "/uploads/2026/07/TPC2026-awards-scaled.png"
       alt: "The Pipeline Awards title card over a night-time photograph of the Vancouver skyline."
       fit: "contain"

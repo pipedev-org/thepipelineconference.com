@@ -6,6 +6,22 @@ author: "Satish Goda"
 
 This page contains the list of the winners of the previous Pipeline Awards, including links to blog posts where photos from the Awards ceremonies may be found.
 
+## 10th Pipeline Awards (2026)
+
+*Pipeline Project of the Year Winner*
+
+|  |
+| --- |
+| **Realtime Pipeline on Twisted**  *Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin and François Tarlier, Dwarf Animation Studio*  Dwarf moved previs, layout, lighting, compositing and rendering into Unreal Engine for Twisted, an 80-minute feature, with final 2K frames averaging under 3 seconds on fewer than 10 GPU nodes. |
+
+*Pipeline Hero of the Year Winner*
+
+|  |
+| --- |
+| **Jean-Francois Panisset** |
+
+Presented live online on 15 December 2026. The recording is coming soon to [The Pipeline Conference YouTube channel](https://www.youtube.com/@ThePipelineConference), and you can [explore all five 2026 finalists](/pipeline-awards/).
+
 ## 9th Annual Pipeline Awards (2022)
 
 *Pipeline Tool Awards Winners*

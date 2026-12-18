@@ -1,0 +1,61 @@
+{{/* GDC Festival of Gaming 2027: the DPPA's Community Partner presence, as a featured section
+     under the home hero. Content comes from gdc_feature in the home page front matter.
+     The GDC partnership asks for the GDC logo and dates on our site until 4 March 2027 and a
+     month of GDC banner ad, so the section stays up until end_date, then removes itself.
+     The panel follows the GDC Community Partner guidelines: the official white logo on a solid
+     GDC Midnight ground (never under 50px tall), the official logo/date lockup, only approved
+     colour pairings inside the panel, no gradients or tints, and the official web ads unaltered. */}}
+{{ with .Params.gdc_feature }}
+{{ $past := false }}
+{{ with .end_date }}{{ if lt (time.AsTime .) now }}{{ $past = true }}{{ end }}{{ end }}
+{{ if not $past }}
+{{ $lockup := .lockup | relURL }}{{ with resources.Get (strings.TrimPrefix "/" .lockup) }}{{ $lockup = .RelPermalink }}{{ end }}
+{{ $logo := .logo | relURL }}{{ with resources.Get (strings.TrimPrefix "/" .logo) }}{{ $logo = .RelPermalink }}{{ end }}
+<section class="gdc-feature" id="gdc" aria-labelledby="gdc-title">
+    <div class="container">
+        <div class="gdc-panel">
+            <div class="gdc-lockup">
+                <img class="gdc-lockup-full" src="{{ $lockup }}" alt="GDC Festival of Gaming, {{ .dates }}, {{ .location }}" width="455" height="64" />
+                <span class="gdc-lockup-compact">
+                    <img src="{{ $logo }}" alt="GDC Festival of Gaming" width="196" height="52" />
+                    <span class="gdc-lockup-date">{{ .dates }}<br />{{ .location }}</span>
+                </span>
+            </div>
+            {{ with .eyebrow }}<p class="gdc-eyebrow">{{ . }}</p>{{ end }}
+            <h2 class="gdc-title" id="gdc-title">{{ .heading }}</h2>
+            {{ with .intro }}<p class="gdc-intro">{{ . | safeHTML }}</p>{{ end }}
+            {{ with .items }}
+            <div class="gdc-items">
+                {{ range . }}
+                <article class="gdc-item">
+                    {{ with .kicker }}<p class="gdc-item-kicker">{{ . }}</p>{{ end }}
+                    <h3 class="gdc-item-title">{{ .title }}</h3>
+                    {{ with .meta }}<p class="gdc-item-meta">{{ . }}</p>{{ end }}
+                    {{ with .body }}<p class="gdc-item-body">{{ . | safeHTML }}</p>{{ end }}
+                </article>
+                {{ end }}
+            </div>
+            {{ end }}
+            {{ with .pass }}
+            <div class="gdc-pass">
+                <p class="gdc-pass-text">{{ .text }}</p>
+                <code class="gdc-code" aria-label="Discount code {{ .code }}">{{ .code }}</code>
+                <a class="btn btn-gdc" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .button }}</a>
+            </div>
+            {{ end }}
+            {{ with .updates }}<p class="gdc-updates">{{ . | safeHTML }}</p>{{ end }}
+            {{ with .banner }}
+            {{ $desk := .desktop | relURL }}{{ with resources.Get (strings.TrimPrefix "/" .desktop) }}{{ $desk = .RelPermalink }}{{ end }}
+            {{ $mob := .mobile | relURL }}{{ with resources.Get (strings.TrimPrefix "/" .mobile) }}{{ $mob = .RelPermalink }}{{ end }}
+            <a class="gdc-banner" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+                <picture>
+                    <source media="(max-width: 760px)" srcset="{{ $mob }}" width="300" height="50" />
+                    <img src="{{ $desk }}" alt="{{ .alt }}" width="728" height="90" loading="lazy" />
+                </picture>
+            </a>
+            {{ end }}
+        </div>
+    </div>
+</section>
+{{ end }}
+{{ end }}

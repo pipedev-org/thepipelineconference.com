@@ -832,6 +832,34 @@ code { font-family: var(--font-mono); }
 }
 .aw-more:hover { background: transparent; color: var(--aw-ink); }
 .aw-more:focus-visible { outline: 3px solid var(--aw-ink); outline-offset: 3px; }
+/* GDC Community Pass winners: GDC's approved pairings only (white and Skyline on Midnight),
+   official white logo at 56px with its clearspace kept by padding. */
+.aw-gdc {
+    --gdc-midnight: #000041; --gdc-skyline: #7c9ffe;
+    display: flex; align-items: flex-start; gap: 20px 28px; margin-top: 20px;
+    padding: 28px 34px 30px 18px; border-radius: var(--radius-lg); background: var(--gdc-midnight); color: #fff;
+}
+.aw-gdc-logo { flex: 0 0 auto; padding: 16px; }
+.aw-gdc-logo img { display: block; height: 56px; width: auto; }
+.aw-gdc-copy { flex: 1 1 auto; min-width: 0; }
+.aw-gdc-eyebrow {
+    margin: 4px 0 8px; font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+    letter-spacing: .16em; text-transform: uppercase; color: var(--gdc-skyline);
+}
+.awards-showcase .aw-gdc-title, .aw-gdc-title { margin: 0 0 8px; color: #fff; font-size: 1.6rem; font-weight: 800; line-height: 1.2; }
+.aw-gdc-intro { margin: 0 0 16px; color: #fff; font-size: 1rem; line-height: 1.6; max-width: 720px; }
+.aw-gdc-names { list-style: none; margin: 0 0 16px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.aw-gdc-names li {
+    margin: 0; padding: 6px 12px; border: 1px solid var(--gdc-skyline); border-radius: 999px;
+    color: #fff; font-weight: 600; font-size: .98rem; line-height: 1.2;
+}
+.aw-gdc-link { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.aw-gdc-link:hover { color: var(--gdc-skyline); }
+@media (max-width: 760px) {
+    .aw-gdc { flex-direction: column; padding: 20px 20px 24px 20px; }
+    .aw-gdc-logo { padding: 16px 16px 4px 0; }
+}
+
 .awards-card-winner {
     position: absolute; right: 10px; top: 10px;
     font-family: var(--font-mono); font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;

@@ -31,6 +31,23 @@ winners:
     accepted_by:
       name: "François Tarlier"
       photo: /uploads/2026/12/awards/francois-tarlier.webp
+  # The GDC Festival of Gaming 2027 Community Pass winners, announced at the same show. Shown in
+  # GDC's brand colours (Midnight, white, Skyline) with the official white logo, at least 50px tall.
+  gdc_passes:
+    logo: /img/gdc/gdc-festival-of-gaming-white.svg
+    eyebrow: "Also announced at the show"
+    title: "GDC Festival of Gaming pass winners"
+    intro: "Congratulations to the community members heading to San Francisco for GDC Festival of Gaming, 1 – 4 March 2027, on passes from the DPPA as a GDC Community Partner."
+    names:
+      - "Alyssa Barrientos"
+      - "Arnaud Grosjean"
+      - "Ryan O'Grady"
+      - "Jerell John"
+      - "Michael Greig"
+      - "Sean Simon"
+      - "Mat Burri"
+    link_text: "See what we're planning at GDC"
+    link_url: "/#gdc"
 nominees:
   - id: nominee-1
     title: Hybrid runtime environments

@@ -48,4 +48,25 @@
         </article>
         {{ end }}
     </div>
+
+    {{ with $w.gdc_passes }}
+    <div class="aw-gdc" aria-labelledby="aw-gdc-title" role="region">
+        {{ with .logo }}
+        <div class="aw-gdc-logo">
+            <img src="{{ . | relURL }}" alt="GDC Festival of Gaming" width="211" height="56" />
+        </div>
+        {{ end }}
+        <div class="aw-gdc-copy">
+            {{ with .eyebrow }}<p class="aw-gdc-eyebrow">{{ . }}</p>{{ end }}
+            <h3 class="aw-gdc-title" id="aw-gdc-title">{{ .title }}</h3>
+            {{ with .intro }}<p class="aw-gdc-intro">{{ . }}</p>{{ end }}
+            {{ with .names }}
+            <ul class="aw-gdc-names">
+                {{ range . }}<li>{{ . }}</li>{{ end }}
+            </ul>
+            {{ end }}
+            {{ with .link_url }}<a class="aw-gdc-link" href="{{ . | relURL }}">{{ $w.gdc_passes.link_text }}</a>{{ end }}
+        </div>
+    </div>
+    {{ end }}
 </div>

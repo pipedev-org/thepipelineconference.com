@@ -1,0 +1,51 @@
+{{/* The winners announcement at the top of /pipeline-awards/, styled after the awards-show slides.
+     Driven by `winners` in data/pipeline_awards_2026.yaml; while that key is absent the page shows
+     the voting countdown instead. */}}
+{{ $w := .winners }}
+<div class="aw" id="winners"{{ with $w.spotlight_image }} style="--aw-spotlight: url('{{ . | relURL }}')"{{ end }}>
+    <div class="aw-banner"{{ with $w.stage_image }} style="background-image: url('{{ . | relURL }}')"{{ end }}>
+        <div class="aw-banner-copy">
+            {{ with $w.eyebrow }}<p class="aw-eyebrow">{{ . }}</p>{{ end }}
+            <h2 class="aw-title" id="awards-winners-title">{{ $w.title | safeHTML }}</h2>
+            {{ with $w.lede }}<p class="aw-lede">{{ . | markdownify }}</p>{{ end }}
+        </div>
+    </div>
+
+    <div class="aw-grid">
+        {{ with $w.hero }}
+        <article class="aw-card aw-card--hero">
+            <p class="aw-kicker">{{ .category }}</p>
+            {{ with .photo }}
+            <div class="aw-media">
+                <span class="aw-portrait"><img src="{{ . | relURL }}" alt="{{ $w.hero.photo_alt }}" width="200" height="200" /></span>
+            </div>
+            {{ end }}
+            <h3 class="aw-name">{{ .name }}</h3>
+            <span class="aw-rule" aria-hidden="true"></span>
+            {{ with .note }}<p class="aw-note">{{ . | markdownify }}</p>{{ end }}
+        </article>
+        {{ end }}
+
+        {{ with $w.project }}
+        <article class="aw-card aw-card--project">
+            <p class="aw-kicker">{{ .category }}</p>
+            {{ with .image }}
+            <div class="aw-media">
+                <span class="aw-art"><img src="{{ . | relURL }}" alt="{{ $w.project.image_alt }}" width="356" height="200" /></span>
+            </div>
+            {{ end }}
+            <h3 class="aw-name">{{ .name }}</h3>
+            {{ with .org }}<p class="aw-org">{{ . }}</p>{{ end }}
+            <span class="aw-rule" aria-hidden="true"></span>
+            {{ with .team }}<p class="aw-note">{{ . }}</p>{{ end }}
+            {{ with .accepted_by }}
+            <p class="aw-accepted">
+                {{ with .photo }}<img class="aw-avatar" src="{{ . | relURL }}" alt="" width="44" height="44" />{{ end }}
+                <span>Accepted live by {{ .name }}</span>
+            </p>
+            {{ end }}
+            {{ with .nominee }}<button type="button" class="aw-more" data-awards-show="{{ . }}">See the project</button>{{ end }}
+        </article>
+        {{ end }}
+    </div>
+</div>

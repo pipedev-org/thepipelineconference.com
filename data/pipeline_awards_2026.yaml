@@ -4,6 +4,33 @@ category: Pipeline Project of the Year
 vote_url: "https://docs.google.com/forms/d/e/1FAIpQLSeC-4NVa2Cj4P91XFWaB-4qGXzRqxisEsLIsA9BsNzzxX5UQg/viewform?usp=dialog"
 vote_closes: "2026-12-11T23:59:00-08:00"
 vote_closes_label: "Voting closes Dec 11th 2026 @ 11:59pm PST"
+
+# The winners announcement at the top of /pipeline-awards/ (layouts/partials/pipeline-awards-winners.html).
+# While it is set, it replaces the voting countdown. Art is from the awards-show deck; the photos are
+# frames from the Zoom recording of the show on 15 December 2026.
+winners:
+  eyebrow: "The 10th Pipeline Awards · TPC 2026"
+  title: 'Congratulations to our <span>2026 winners</span>'
+  lede: "Presented live online on 15 December 2026. The recording is coming soon to [our YouTube channel](https://www.youtube.com/@ThePipelineConference): [subscribe to our newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) and we will let you know when it is up."
+  stage_image: /uploads/2026/12/awards/awards-2026-stage.webp
+  spotlight_image: /uploads/2026/12/awards/awards-2026-spotlight.webp
+  hero:
+    category: "2026 Pipeline Hero of the Year"
+    name: "Jean-Francois Panisset"
+    photo: /uploads/2026/12/awards/jf-panisset.webp
+    photo_alt: "Jean-Francois Panisset accepting the award on Zoom."
+    note: "Nominated by the community and chosen by our awards committee."
+  project:
+    category: "2026 Pipeline Project of the Year"
+    nominee: nominee-5
+    name: "Realtime Pipeline on Twisted"
+    org: "Dwarf Animation Studio"
+    team: "Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin and François Tarlier"
+    image: /uploads/2026/12/awards/twisted-key-art.webp
+    image_alt: "Key art for the animated feature Twisted: a hilltop village above autumn vineyards."
+    accepted_by:
+      name: "François Tarlier"
+      photo: /uploads/2026/12/awards/francois-tarlier.webp
 nominees:
   - id: nominee-1
     title: Hybrid runtime environments

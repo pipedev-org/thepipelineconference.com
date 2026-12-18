@@ -770,6 +770,91 @@ code { font-family: var(--font-mono); }
     outline: 3px solid var(--color-cyan); outline-offset: 3px;
 }
 
+/* ---- Pipeline Awards winners announcement (styled after the awards-show slides) ---- */
+.aw { --aw-ink: #15191f; --aw-amber: #f0a935; margin: 0 0 36px; }
+.aw-banner {
+    position: relative; overflow: hidden; min-height: 360px; display: flex; align-items: center;
+    border-radius: var(--radius-lg); border: 1px solid var(--color-hairline);
+    background-color: #14191f; background-repeat: no-repeat; background-size: auto 100%; background-position: right center;
+}
+.aw-banner::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(20, 25, 31, .96) 0%, rgba(20, 25, 31, .8) 38%, rgba(20, 25, 31, 0) 58%);
+}
+.aw-banner::after, .aw-card::before {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--gradient-spectrum);
+}
+.aw-banner-copy { position: relative; z-index: 1; max-width: 560px; padding: 48px 52px; }
+.aw-eyebrow {
+    margin: 0 0 14px; font-family: var(--font-mono); font-size: 13px; font-weight: 600;
+    letter-spacing: .18em; text-transform: uppercase; color: var(--aw-amber);
+}
+.awards-showcase .aw-title { margin: 0 0 16px; font-size: 3.4rem; font-weight: 800; line-height: 1.02; letter-spacing: -.015em; color: #fff; }
+.aw-title span { color: var(--aw-amber); }
+.aw-lede { margin: 0; color: var(--color-body); font-size: 1.08rem; line-height: 1.6; }
+.aw-lede a { color: var(--color-cyan); }
+
+.aw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
+.aw-card {
+    position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+    text-align: center; color: var(--aw-ink); padding: 40px 36px 36px; border-radius: var(--radius-lg);
+    background: var(--aw-spotlight, none) center top / cover no-repeat, linear-gradient(160deg, #f4b23d, #eb9a38);
+}
+.aw-card::after {
+    content: ""; position: absolute; top: -170px; right: -170px; width: 380px; height: 380px; pointer-events: none;
+    background: repeating-radial-gradient(circle, transparent 0 22px, rgba(70, 40, 5, .2) 22px 23px);
+    -webkit-mask-image: radial-gradient(circle, #000 50%, transparent 71%); mask-image: radial-gradient(circle, #000 50%, transparent 71%);
+}
+.aw-card > * { position: relative; z-index: 1; }
+.aw-kicker {
+    margin: 0 0 22px; font-family: var(--font-mono); font-size: 13px; font-weight: 600;
+    letter-spacing: .18em; text-transform: uppercase; color: var(--aw-ink);
+}
+.aw-media { display: flex; align-items: center; justify-content: center; width: 100%; height: 240px; margin-bottom: 24px; }
+.aw-portrait {
+    display: block; width: 236px; height: 236px; padding: 5px; border-radius: 50%;
+    background: linear-gradient(140deg, #e8734a, #e8a54a 45%, #4dd0e1);
+    box-shadow: 0 14px 34px rgba(80, 40, 0, .35);
+}
+.aw-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 3px solid var(--aw-ink); }
+.aw-art { display: block; border-radius: var(--radius-md); overflow: hidden; box-shadow: 0 14px 34px rgba(80, 40, 0, .35); width: 427px; max-width: 100%; }
+.aw-art img { display: block; width: 100%; height: auto; }
+.awards-showcase .aw-name { margin: 0; color: var(--aw-ink); font-size: 2.3rem; font-weight: 800; line-height: 1.08; letter-spacing: -.01em; }
+.aw-org { margin: 8px 0 0; font-weight: 700; font-size: 1.1rem; color: var(--aw-ink); }
+.aw-rule { display: block; width: 84px; height: 2px; background: var(--aw-ink); margin: 18px auto; }
+.aw-note { margin: 0; max-width: 440px; color: #2b2418; font-size: 1rem; line-height: 1.5; }
+.aw-note a { color: var(--aw-ink); }
+.aw-accepted { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 14px 0 0; font-weight: 600; color: var(--aw-ink); }
+.aw-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--aw-ink); }
+.aw-more {
+    margin-top: 18px; font-family: var(--font-display); font-weight: 700; font-size: 15px; cursor: pointer;
+    color: #fff; background: var(--aw-ink); border: 2px solid var(--aw-ink); border-radius: var(--radius-sm); padding: 10px 20px;
+}
+.aw-more:hover { background: transparent; color: var(--aw-ink); }
+.aw-more:focus-visible { outline: 3px solid var(--aw-ink); outline-offset: 3px; }
+.awards-card-winner {
+    position: absolute; right: 10px; top: 10px;
+    font-family: var(--font-mono); font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--aw-ink, #15191f); background: var(--color-amber); border-radius: 999px; padding: 4px 9px;
+}
+
+@media (max-width: 900px) {
+    .aw-grid { grid-template-columns: 1fr; }
+    .aw-banner { min-height: 340px; }
+    .aw-banner::before { background: linear-gradient(90deg, rgba(20, 25, 31, .95) 0%, rgba(20, 25, 31, .8) 50%, rgba(20, 25, 31, .2) 100%); }
+}
+@media (max-width: 560px) {
+    .aw-banner { align-items: flex-end; min-height: 0; padding-top: 210px; background-size: auto 300px; background-position: 68% top; }
+    .aw-banner::before { background: linear-gradient(0deg, rgba(20, 25, 31, 1) 0%, rgba(20, 25, 31, .96) 50%, rgba(20, 25, 31, 0) 72%); }
+    .aw-banner-copy { padding: 28px 22px; }
+    .awards-showcase .aw-title { font-size: 2.3rem; }
+    .aw-card { padding: 32px 20px 28px; }
+    .aw-kicker { font-size: 12px; letter-spacing: .12em; }
+    .awards-showcase .aw-name { font-size: 1.85rem; }
+    .aw-portrait { width: 184px; height: 184px; }
+    .aw-media { height: auto; margin-bottom: 20px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .awards-card { transition: none; }
     .awards-card:hover { transform: none; }

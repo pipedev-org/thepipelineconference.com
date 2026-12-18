@@ -121,6 +121,11 @@
             step(1);
             return;
         }
+        var jump = event.target.closest("[data-awards-show]");
+        if (jump && root.contains(jump)) {
+            show(jump.getAttribute("data-awards-show"), "top");
+            return;
+        }
         var open = event.target.closest("[data-awards-open]");
         if (open && root.contains(open)) {
             show(open.getAttribute("data-awards-open"), "top");

@@ -1,7 +1,11 @@
 {{ $awards := hugo.Data.pipeline_awards_2026 }}
 {{ if and $awards $awards.nominees }}
-<section class="awards-showcase" data-awards aria-labelledby="awards-showcase-title">
+{{ $winners := $awards.winners }}
+<section class="awards-showcase" data-awards aria-labelledby="{{ if $winners }}awards-winners-title{{ else }}awards-showcase-title{{ end }}">
     <div class="container">
+        {{ if $winners }}
+        {{ partial "pipeline-awards-winners.html" $awards }}
+        {{ else }}
         {{ with $awards.vote_closes }}
         <div class="awards-deadline">
             <p class="awards-deadline-label">{{ $awards.vote_closes_label }}</p>
@@ -29,9 +33,13 @@
             </div>
         </div>
         {{ end }}
+        {{ end }}
 
         <div class="awards-stage" data-awards-stage>
             <div class="awards-stage-head">
+                {{ if $winners }}
+                <h2 id="awards-showcase-title">Explore the 2026 finalists</h2>
+                {{ else }}
                 {{ $votingClosed := false }}
                 {{ with $awards.vote_closes }}{{ if lt (time.AsTime .) now }}{{ $votingClosed = true }}{{ end }}{{ end }}
                 <h2 id="awards-showcase-title" data-awards-vote-heading>{{ if $votingClosed }}Voting has closed{{ else }}Voting is now open{{ end }}</h2>
@@ -40,6 +48,7 @@
                 <span class="btn btn-past awards-vote" data-awards-vote aria-disabled="true">Voting closed</span>
                 {{ else }}
                 <a class="btn btn-accent awards-vote" data-awards-vote href="{{ $awards.vote_url }}" target="_blank" rel="noopener noreferrer">Vote now</a>
+                {{ end }}
                 {{ end }}
                 {{ end }}
             </div>
@@ -99,6 +108,7 @@
                 <div class="awards-card-media">
                     <img src="{{ $nominee.image | relURL }}" alt="{{ $nominee.image_alt }}">
                     <span class="awards-card-index">{{ printf "%02d" (add $index 1) }}</span>
+                    {{ with $winners }}{{ if eq $nominee.id .project.nominee }}<span class="awards-card-winner">Project of the Year</span>{{ end }}{{ end }}
                 </div>
                 <p class="awards-card-title">{{ $cardTitle }}</p>
                 <span class="awards-learn">Learn more</span>

@@ -30,7 +30,7 @@ winners:
     name: "Realtime Pipeline on Twisted"
     org: "Dwarf Animation Studio"
     # From the finalist write-up read at the show, and François Tarlier's acceptance.
-    quote: "We also know that we have lots of room for improvement in this pipeline, and this is really exciting."
+    quote: "I want to thank every single team and department at Dwarf who contributed to pushing the boundaries of what is possible with the engine."
     quote_by: "François Tarlier, accepting the award"
     summary: "Dwarf moved its pipeline, from previs to final render, into Unreal Engine, so departments work in one viewport instead of handing files off. Final 2K frames average under three seconds, and the 80-minute feature shipped in 16 months on fewer than 10 GPU nodes."
     team: "Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin and François Tarlier"

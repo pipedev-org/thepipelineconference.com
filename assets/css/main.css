@@ -823,6 +823,17 @@ code { font-family: var(--font-mono); }
 .aw-org { margin: 8px 0 0; font-weight: 700; font-size: 1.1rem; color: var(--aw-ink); }
 .aw-rule { display: block; width: 84px; height: 2px; background: var(--aw-ink); margin: 18px auto; }
 .aw-note { margin: 0; max-width: 440px; color: #2b2418; font-size: 1rem; line-height: 1.5; }
+.aw-quote { margin: 0 0 14px; max-width: 460px; }
+.awards-showcase .aw-quote blockquote, .aw-quote blockquote { margin: 0; padding: 0; border: 0; background: none; }
+.aw-quote blockquote p { margin: 0; color: var(--aw-ink); font-size: 1.32rem; font-weight: 700; font-style: italic; line-height: 1.3; }
+.aw-quote blockquote p::before { content: "\201C"; }
+.aw-quote blockquote p::after { content: "\201D"; }
+.aw-quote figcaption {
+    margin-top: 8px; font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+    letter-spacing: .14em; text-transform: uppercase; color: #3a2d17;
+}
+.aw-summary { margin: 0 0 14px; max-width: 460px; color: #2b2418; font-size: 1rem; line-height: 1.55; }
+.aw-summary + .aw-note { font-size: .9rem; opacity: .85; }
 .aw-note a { color: var(--aw-ink); }
 .aw-accepted { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 14px 0 0; font-weight: 600; color: var(--aw-ink); }
 .aw-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--aw-ink); }

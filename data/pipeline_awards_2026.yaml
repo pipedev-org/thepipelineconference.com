@@ -19,6 +19,10 @@ winners:
     name: "Jean-Francois Panisset"
     photo: /uploads/2026/12/awards/jf-panisset.webp
     photo_alt: "Jean-Francois Panisset accepting the award on Zoom."
+    # From Carol Payne's presentation and JF's acceptance at the show on 15 December 2026.
+    quote: "He does the tasks that need doing, not the tasks that get seen."
+    quote_by: "Carol Payne, presenting the award"
+    summary: "JF chairs the Academy Software Foundation's CI working group, keeping the build containers current with the VFX Reference Platform so projects across the foundation have solid ground to build on. He has been part of the ASWF since its beginning, as the Technical Advisory Council's dependable note taker, and has served on the VES Technology Committee since 2013. His career runs from Flame and Inferno at Discreet Logic to building pipelines at Sony Pictures Imageworks."
     note: "Nominated by the community and chosen by our awards committee."
   project:
     category: "2026 Pipeline Project of the Year"
@@ -37,7 +41,7 @@ winners:
     logo: /img/gdc/gdc-festival-of-gaming-white.svg
     eyebrow: "Also announced at the show"
     title: "GDC Festival of Gaming pass winners"
-    intro: "Congratulations to the community members heading to San Francisco for GDC Festival of Gaming, 1 – 4 March 2027, on passes from the DPPA as a GDC Community Partner."
+    intro: "Congratulations to the community members heading to San Francisco for GDC Festival of Gaming, 1 –⁠4 March 2027, on passes from the DPPA as a GDC Community Partner."
     names:
       - "Alyssa Barrientos"
       - "Arnaud Grosjean"

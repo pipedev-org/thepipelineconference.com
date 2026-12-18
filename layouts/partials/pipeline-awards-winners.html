@@ -44,13 +44,26 @@
             <h3 class="aw-name">{{ .name }}</h3>
             {{ with .org }}<p class="aw-org">{{ . }}</p>{{ end }}
             <span class="aw-rule" aria-hidden="true"></span>
-            {{ with .team }}<p class="aw-note">{{ . }}</p>{{ end }}
+            {{ with .quote }}
+            <figure class="aw-quote">
+                <blockquote><p>{{ . }}</p></blockquote>
+                {{ with $w.project.quote_by }}
+                <figcaption class="aw-quote-by">
+                    {{ with $w.project.accepted_by.photo }}<img class="aw-avatar" src="{{ . | relURL }}" alt="" width="44" height="44" />{{ end }}
+                    <span>{{ . }}</span>
+                </figcaption>
+                {{ end }}
+            </figure>
+            {{ else }}
             {{ with .accepted_by }}
             <p class="aw-accepted">
                 {{ with .photo }}<img class="aw-avatar" src="{{ . | relURL }}" alt="" width="44" height="44" />{{ end }}
                 <span>Accepted live by {{ .name }}</span>
             </p>
             {{ end }}
+            {{ end }}
+            {{ with .summary }}<p class="aw-summary">{{ . | markdownify }}</p>{{ end }}
+            {{ with .team }}<p class="aw-note aw-team">{{ . }}</p>{{ end }}
             {{ with .nominee }}<button type="button" class="aw-more" data-awards-show="{{ . }}">See the project</button>{{ end }}
         </article>
         {{ end }}

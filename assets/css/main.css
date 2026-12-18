@@ -834,6 +834,8 @@ code { font-family: var(--font-mono); }
 }
 .aw-summary { margin: 0 0 14px; max-width: 460px; color: #2b2418; font-size: 1rem; line-height: 1.55; }
 .aw-summary + .aw-note { font-size: .9rem; opacity: .85; }
+.aw-summary + .aw-team { opacity: 1; font-weight: 600; }
+.aw-quote-by { display: flex; align-items: center; justify-content: center; gap: 10px; }
 .aw-note a { color: var(--aw-ink); }
 .aw-accepted { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 14px 0 0; font-weight: 600; color: var(--aw-ink); }
 .aw-avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid var(--aw-ink); }

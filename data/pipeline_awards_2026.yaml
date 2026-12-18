@@ -22,13 +22,17 @@ winners:
     # From Carol Payne's presentation and JF's acceptance at the show on 15 December 2026.
     quote: "He does the tasks that need doing, not the tasks that get seen."
     quote_by: "Carol Payne, presenting the award"
-    summary: "JF chairs the Academy Software Foundation's CI working group, keeping the build containers current with the VFX Reference Platform so projects across the foundation have solid ground to build on. He has been part of the ASWF since its beginning, as the Technical Advisory Council's dependable note taker, and has served on the VES Technology Committee since 2013. His career runs from Flame and Inferno at Discreet Logic to building pipelines at Sony Pictures Imageworks."
+    summary: "JF chairs the Academy Software Foundation's CI working group, keeping the build containers current with the VFX Reference Platform so projects across the foundation have solid ground to build on. He has been part of the ASWF since its beginning, as the Technical Advisory Council's dependable note taker, and has served on the VES Technology Committee since 2013, where he has been part of the VFX Reference Platform effort, now in its 14th year. His career runs from Flame and Inferno at Discreet Logic to building pipelines at Sony Pictures Imageworks."
     note: "Nominated by the community and chosen by our awards committee."
   project:
     category: "2026 Pipeline Project of the Year"
     nominee: nominee-5
     name: "Realtime Pipeline on Twisted"
     org: "Dwarf Animation Studio"
+    # From the finalist write-up read at the show, and François Tarlier's acceptance.
+    quote: "We also know that we have lots of room for improvement in this pipeline, and this is really exciting."
+    quote_by: "François Tarlier, accepting the award"
+    summary: "Dwarf moved its pipeline, from previs to final render, into Unreal Engine, so departments work in one viewport instead of handing files off. Final 2K frames average under three seconds, and the 80-minute feature shipped in 16 months on fewer than 10 GPU nodes."
     team: "Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin and François Tarlier"
     image: /uploads/2026/12/awards/twisted-key-art.webp
     image_alt: "Key art for the animated feature Twisted: a hilltop village above autumn vineyards."
@@ -41,7 +45,7 @@ winners:
     logo: /img/gdc/gdc-festival-of-gaming-white.svg
     eyebrow: "Also announced at the show"
     title: "GDC Festival of Gaming pass winners"
-    intro: "Congratulations to the community members heading to San Francisco for GDC Festival of Gaming, 1 –⁠4 March 2027, on passes from the DPPA as a GDC Community Partner."
+    intro: "Congratulations also to the following community members who won Festival Passes to the GDC Festival of Gaming in San Francisco, 1 –⁠4 March 2027, from the Digital Production Pipeline Association, which is a GDC Community Partner."
     names:
       - "Alyssa Barrientos"
       - "Arnaud Grosjean"

@@ -12,7 +12,7 @@ This page contains the list of the winners of the previous Pipeline Awards, incl
 
 |  |
 | --- |
-| **Realtime Pipeline on Twisted**  *Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin and François Tarlier, Dwarf Animation Studio*  Dwarf moved previs, layout, lighting, compositing and rendering into Unreal Engine for Twisted, an 80-minute feature, with final 2K frames averaging under 3 seconds on fewer than 10 GPU nodes. |
+| **Realtime Pipeline on Twisted**  *Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin, Damien Vie and François Tarlier, Dwarf Animation Studio*  Dwarf moved previs, layout, lighting, compositing and rendering into Unreal Engine for Twisted, an 80-minute feature, with final 2K frames averaging under 3 seconds on fewer than 10 GPU nodes. |
 
 *Pipeline Hero of the Year Winner*
 

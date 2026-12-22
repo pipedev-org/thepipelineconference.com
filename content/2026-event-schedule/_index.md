@@ -7,7 +7,7 @@ author: "Fran"
 programme:
   eyebrow: "TPC 2026 · Online · Free to watch"
   heading: "The 2026 online programme"
-  intro: 'TPC 2026 moved online from Vancouver, so this year anyone could join from anywhere. The programme our volunteers built ran across two free days in October: Tuesday 20 October, morning and afternoon, with the kickoff of the DPPA Online Speaker Series after The Agentic Pipeline; and Tuesday 27 October. Every talk ended in live Q&A, and all three sessions are now free to watch on <a href="https://www.youtube.com/@ThePipelineConference">The Pipeline Conference YouTube channel</a>. The tenth Pipeline Awards closed out the year on Tuesday 15 December, and the recording is coming soon to the channel. Next, we are taking the pipeline community to GDC Festival of Gaming in San Francisco, 1 to 4 March 2027: <a href="/#gdc">see what we are planning</a>.'
+  intro: 'TPC 2026 moved online from Vancouver, so this year anyone could join from anywhere. The programme our volunteers built ran across two free days in October: Tuesday 20 October, morning and afternoon, with the kickoff of the DPPA Online Speaker Series after The Agentic Pipeline; and Tuesday 27 October. Every talk ended in live Q&A, and all three sessions are now free to watch on <a href="https://www.youtube.com/@ThePipelineConference">The Pipeline Conference YouTube channel</a>. The tenth Pipeline Awards closed out the year on Tuesday 15 December, and you can <a href="https://youtu.be/e7R1GRbenIg">watch the show</a> there too. Next, we are taking the pipeline community to GDC Festival of Gaming in San Francisco, 1 to 4 March 2027: <a href="/#gdc">see what we are planning</a>.'
   days:
     - eyebrow: "Tuesday 20 October · Morning"
       title: "The Agentic Pipeline"
@@ -88,16 +88,17 @@ programme:
       date: "Tuesday 15 December 2026"
       end_date: 2026-12-16
       time: "09:00 Pacific Time"
-      format: "Presented live online · Recording coming soon to YouTube"
+      format: "Presented live online · Free to watch on YouTube"
       accent: "purple"
-      cta_past: "Recording coming soon"
+      video_url: "https://youtu.be/e7R1GRbenIg"
+      video_text: "Watch the show"
       cta_text: "Register free on Luma"
       cta_url: "https://luma.com/hvrcu94q"
       cta_style: "btn-accent"
-      body: "The tenth Pipeline Awards, presented as its own show. Congratulations to Jean-Francois Panisset, Pipeline Hero of the Year, and to the team at Dwarf Animation Studio, whose Realtime Pipeline on Twisted won Pipeline Project of the Year. Thank you to everyone who voted and tuned in: the recording is coming soon to our YouTube channel. Read more <a href=\"/pipeline-awards/\">about the awards</a>."
+      body: "The tenth Pipeline Awards, presented as its own show. Congratulations to Jean-Francois Panisset, Pipeline Hero of the Year, and to the team at Dwarf Animation Studio, whose Realtime Pipeline on Twisted won Pipeline Project of the Year. Thank you to everyone who voted and tuned in. Read more <a href=\"/pipeline-awards/\">about the awards</a>."
 ---
 
-All three October sessions are now free to watch on YouTube: [The Agentic Pipeline](https://youtu.be/bWvxBu_vVes), the [Speaker Series kickoff](https://youtu.be/FmnC742Ogvw) and [Core Pipeline Services](https://youtu.be/u6NRNxPXdTo). [Newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) subscribers hear about everything else first.
+Every TPC 2026 session is now free to watch on YouTube: [The Agentic Pipeline](https://youtu.be/bWvxBu_vVes), the [Speaker Series kickoff](https://youtu.be/FmnC742Ogvw), [Core Pipeline Services](https://youtu.be/u6NRNxPXdTo) and [The Pipeline Awards](https://youtu.be/e7R1GRbenIg). [Newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) subscribers hear about everything else first.
 
 ---
 

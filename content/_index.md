@@ -17,14 +17,14 @@ event_address: "Watch the recordings from anywhere"
 event_date: "Tuesday 20 & Tuesday 27 October 2026"
 event_time: "The Pipeline Awards · Tuesday 15 December 2026"
 
-banner_blurb: "Two days of talks from people who have built production pipelines at Digital Domain, Stability AI, Pixar, Ubisoft, Sony Pictures Imageworks and The Mill, plus the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. All three sessions are free to watch on YouTube, and the tenth Pipeline Awards closed out the year on 15 December. Next, the DPPA is a GDC Festival of Gaming Community Partner, in San Francisco from 1 to 4 March 2027."
+banner_blurb: "Two days of talks from people who have built production pipelines at Digital Domain, Stability AI, Pixar, Ubisoft, Sony Pictures Imageworks and The Mill, plus the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. All three sessions are free to watch on YouTube, and so is the tenth Pipeline Awards show, which closed out the year on 15 December. Next, the DPPA is a GDC Festival of Gaming Community Partner, in San Francisco from 1 to 4 March 2027."
 
 # The hero shows these bullets in place of the blurb (the blurb stays as the meta description).
 # Markdown is allowed: lead with a bold phrase so the list scans.
 banner_points:
   - "**Two days of talks, free to watch** from people who have built production pipelines at Digital Domain, Stability AI, Pixar, Ubisoft, Sony Pictures Imageworks and The Mill"
   - "**DPPA Online Speaker Series kickoff** with Alex Hughes of Miris, recorded on the afternoon of the 20th"
-  - "**The tenth Pipeline Awards** closed out the year on 15 December: congratulations to Jean-Francois Panisset and the Realtime Pipeline on Twisted team at Dwarf Animation Studio. The recording is coming soon to our [YouTube channel](https://www.youtube.com/@ThePipelineConference)"
+  - "**The tenth Pipeline Awards** closed out the year on 15 December: congratulations to Jean-Francois Panisset and the Realtime Pipeline on Twisted team at Dwarf Animation Studio. [Watch the show on YouTube](https://youtu.be/e7R1GRbenIg)"
 
 # The next big event, as a callout card in the hero just under the TPC 2026 block.
 # It removes itself once end_date has passed. Delete or comment out to hide it sooner.
@@ -90,6 +90,9 @@ banner_buttons:
   - text: "Watch · Core Pipeline Services"
     url: "https://youtu.be/u6NRNxPXdTo"
     style: "btn-accent btn-watch"
+  - text: "Watch · The Pipeline Awards"
+    url: "https://youtu.be/e7R1GRbenIg"
+    style: "btn-accent btn-watch"
 
 # The line-up as a row of faces under the hero buttons. Ids are in data/tpc2026_speakers.yaml.
 hero_speakers:
@@ -148,7 +151,7 @@ spotlights:
 online_events:
   eyebrow: "TPC 2026 · Online · Free"
   heading: "Two days of talks and an awards show"
-  intro: "We moved TPC 2026 online from Vancouver, and the room got a whole lot bigger. Tuesday 20 October ran morning and afternoon: The Agentic Pipeline, then the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. Core Pipeline Services followed on the 27th, and the tenth Pipeline Awards closed out the year on Tuesday 15 December. All three October sessions are free to watch on YouTube, and the Awards recording is on its way: <a href=\"https://www.youtube.com/@ThePipelineConference\" target=\"_blank\" rel=\"noopener noreferrer\">follow the channel</a>, <a href=\"/2026-event-schedule/\">see the full run of show</a>, or <a href=\"https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv\">subscribe to our newsletter</a> for news from TPC."
+  intro: "We moved TPC 2026 online from Vancouver, and the room got a whole lot bigger. Tuesday 20 October ran morning and afternoon: The Agentic Pipeline, then the kickoff of the DPPA Online Speaker Series with Alex Hughes of Miris. Core Pipeline Services followed on the 27th, and the tenth Pipeline Awards closed out the year on Tuesday 15 December. All three October sessions and the Awards show are free to watch on YouTube: <a href=\"https://www.youtube.com/@ThePipelineConference\" target=\"_blank\" rel=\"noopener noreferrer\">follow the channel</a>, <a href=\"/2026-event-schedule/\">see the full run of show</a>, or <a href=\"https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv\">subscribe to our newsletter</a> for news from TPC."
   items:
     - eyebrow: "Tuesday 20 October · Morning"
       title: "The Agentic Pipeline"
@@ -207,8 +210,9 @@ online_events:
       speakers: "Our 2026 awardees"
       cost: "Free"
       accent: "purple"
-      body: "The tenth Pipeline Awards, presented as its own show. Congratulations to Jean-Francois Panisset, Pipeline Hero of the Year, and to the team at Dwarf Animation Studio, whose Realtime Pipeline on Twisted won Pipeline Project of the Year. Thank you to everyone who voted and tuned in: the recording is coming soon to our YouTube channel. Read more <a href=\"/pipeline-awards/\">about the awards</a>."
-      cta_past: "Recording coming soon"
+      body: "The tenth Pipeline Awards, presented as its own show. Congratulations to Jean-Francois Panisset, Pipeline Hero of the Year, and to the team at Dwarf Animation Studio, whose Realtime Pipeline on Twisted won Pipeline Project of the Year. Thank you to everyone who voted and tuned in. Read more <a href=\"/pipeline-awards/\">about the awards</a>."
+      video_url: "https://youtu.be/e7R1GRbenIg"
+      video_text: "Watch the show"
       cta_text: "Register free on Luma"
       cta_url: "https://luma.com/hvrcu94q"
       cta_style: "btn-accent"
@@ -260,7 +264,7 @@ why_attend:
       link_text: "See the schedule"
       link_url: "/2026-event-schedule/"
     - title: "Celebrate the latest advances with the Pipeline Awards"
-      body: "The tenth Pipeline Awards closed out the year on Tuesday 15 December, with the recording coming soon to our YouTube channel. Our independent panel chose this year's awardees across two categories: Pipeline Project of the Year, for the tools that save studios months of work, and Pipeline Hero of the Year, for the people who build them."
+      body: "The tenth Pipeline Awards closed out the year on Tuesday 15 December, and the show is now free to watch on our YouTube channel. Our independent panel chose this year's awardees across two categories: Pipeline Project of the Year, for the tools that save studios months of work, and Pipeline Hero of the Year, for the people who build them."
       image: "/uploads/2026/07/TPC2026-awards-scaled.png"
       alt: "The Pipeline Awards title card over a night-time photograph of the Vancouver skyline."
       fit: "contain"

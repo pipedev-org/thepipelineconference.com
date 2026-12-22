@@ -11,7 +11,9 @@ vote_closes_label: "Voting closes Dec 11th 2026 @ 11:59pm PST"
 winners:
   eyebrow: "The 10th Pipeline Awards · TPC 2026"
   title: 'Congratulations to our <span>2026 winners</span>'
-  lede: "Presented live online on 15 December 2026. The recording is coming soon to [our YouTube channel](https://www.youtube.com/@ThePipelineConference): [subscribe to our newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) and we will let you know when it is up."
+  lede: "Presented live online on 15 December 2026, and now free to watch on YouTube, with both acceptances and the live Q&A with our finalists."
+  video_url: "https://youtu.be/e7R1GRbenIg"
+  video_text: "Watch the show"
   stage_image: /uploads/2026/12/awards/awards-2026-stage.webp
   spotlight_image: /uploads/2026/12/awards/awards-2026-spotlight.webp
   hero:

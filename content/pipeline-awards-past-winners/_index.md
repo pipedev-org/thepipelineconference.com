@@ -20,7 +20,7 @@ This page contains the list of the winners of the previous Pipeline Awards, incl
 | --- |
 | **Jean-Francois Panisset** |
 
-Presented live online on 15 December 2026. The recording is coming soon to [The Pipeline Conference YouTube channel](https://www.youtube.com/@ThePipelineConference), and you can [explore all five 2026 finalists](/pipeline-awards/).
+Presented live online on 15 December 2026. [Watch the show on YouTube](https://youtu.be/e7R1GRbenIg), and [explore all five 2026 finalists](/pipeline-awards/).
 
 ## 9th Annual Pipeline Awards (2022)
 

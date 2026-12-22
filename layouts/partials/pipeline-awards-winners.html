@@ -8,6 +8,7 @@
             {{ with $w.eyebrow }}<p class="aw-eyebrow">{{ . }}</p>{{ end }}
             <h2 class="aw-title" id="awards-winners-title">{{ $w.title | safeHTML }}</h2>
             {{ with $w.lede }}<p class="aw-lede">{{ . | markdownify }}</p>{{ end }}
+            {{ with $w.video_url }}<a class="btn btn-accent btn-watch aw-watch" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ default "Watch the show" $w.video_text }}</a>{{ end }}
         </div>
     </div>
 

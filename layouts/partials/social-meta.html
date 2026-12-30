@@ -1,0 +1,22 @@
+{{/* Link preview (Open Graph / Twitter card) tags. Without an explicit og:image,
+     LinkedIn and other sites skip the small header logo and pick the first large
+     image on the page, usually a speaker headshot. Blog posts that embed their own
+     image are left alone so they keep using it. */}}
+{{ if not (and .IsPage (in (string .Content) "<img")) }}
+{{ $img := resources.Get "images/social-preview.png" }}
+{{ $title := .Site.Title }}
+{{ if not .IsHome }}{{ $title = printf "%s | %s" .Title .Site.Title }}{{ end }}
+<meta property="og:type" content="{{ cond .IsPage "article" "website" }}" />
+<meta property="og:site_name" content="{{ .Site.Title }}" />
+<meta property="og:title" content="{{ $title }}" />
+<meta property="og:url" content="{{ .Permalink }}" />
+{{ with or .Description .Params.banner_blurb }}<meta property="og:description" content="{{ . }}" />{{ end }}
+<meta property="og:image" content="{{ $img.Permalink }}" />
+<meta property="og:image:type" content="{{ $img.MediaType.Type }}" />
+<meta property="og:image:width" content="{{ $img.Width }}" />
+<meta property="og:image:height" content="{{ $img.Height }}" />
+<meta property="og:image:alt" content="{{ .Site.Title }} logo" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{{ $img.Permalink }}" />
+<meta name="twitter:image:alt" content="{{ .Site.Title }} logo" />
+{{ end }}

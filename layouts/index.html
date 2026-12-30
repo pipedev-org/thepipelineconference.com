@@ -6,6 +6,7 @@
     <title>{{ .Site.Title }}</title>
     {{ with .Params.banner_blurb }}<meta name="description" content="{{ . }}" />{{ end }}
     {{ partial "stylesheets" . }}
+    {{ partial "social-meta.html" . }}
 </head>
 
 <body>
